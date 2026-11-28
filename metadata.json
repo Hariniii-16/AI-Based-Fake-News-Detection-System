@@ -1,0 +1,6 @@
+{
+  "name": "VeritasNLP — AI-Based Fake News Detection System",
+  "description": "Postgraduate AI, Machine Learning, and NLP research workbench and real-time fake news detection platform with multi-stage preprocessing, feature attribution, system architecture diagrams, and complete 11-chapter documentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
